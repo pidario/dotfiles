@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=WLSunset
+Exec=wlsunset -l 44 -L 8
+NotShowIn=XFCE;
